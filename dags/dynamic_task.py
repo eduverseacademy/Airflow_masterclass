@@ -6,7 +6,7 @@ from datetime import datetime
     schedule = None,
     tags = ["dynamic_task_demo"]
 )
-def dynamic_task_example():
+def dynamic_task_example(): 
 
     @task
     def get_files():
@@ -14,7 +14,7 @@ def dynamic_task_example():
     
     @task
     def process_file(file_name):
-        print(f"Processing {file_name}")
+        print(f"Processing {file_name1}") 
     
     files = get_files()
     process_file.expand(file_name=files)
